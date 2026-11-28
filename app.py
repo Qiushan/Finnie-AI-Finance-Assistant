@@ -46,6 +46,7 @@ with st.expander("Cloud API Diagnostic"):
                     f"OpenAI response: {result.output_text}"
                 )
 
+    
         except Exception as e:
             st.error(
                 f"OpenAI diagnostic failed: "
@@ -62,6 +63,28 @@ with st.expander("Cloud API Diagnostic"):
             if isinstance(body, dict):
                 st.write("Error type:", body.get("type"))
                 st.write("Error code:", body.get("code"))
+
+    if st.button("List Available OpenAI Models"):
+        try:
+            client = OpenAI(
+                api_key=os.getenv("OPENAI_API_KEY")
+            )
+
+            models = client.models.list()
+
+            model_ids = sorted(
+                m.id for m in models.data
+                if m.id.startswith(("gpt-", "o"))
+            )
+
+            st.write("Models visible to this API key:")
+            st.write(model_ids)
+
+        except Exception as e:
+            st.error(
+                f"Model listing failed: {type(e).__name__}"
+            )
+
 
             # Do not print raw exceptions: they may
             # contain sensitive request information.
