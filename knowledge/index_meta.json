@@ -1,0 +1,6 @@
+{
+  "source_hash": "6012d70bfaaf613f2ff9e08d71452078d311694e5bd5e7a21fbabd0ec65563c3",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "chunks": 50,
+  "articles": 50
+}

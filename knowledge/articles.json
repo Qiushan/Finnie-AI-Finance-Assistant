@@ -1,0 +1,402 @@
+[
+  {
+    "title": "Five Questions to Ask Before You Invest",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/five-questions-ask-you-invest",
+    "content": "Before investing, understand the product, its risks, expenses, available information, and whether the investment aligns with your objectives. Asking questions and verifying claims helps investors avoid decisions based only on marketing promises.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Understanding Fees",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/understanding-fees",
+    "content": "Investment fees reduce the portion of returns that investors keep. Expenses can include trading commissions, account charges, management fees, and mutual fund operating costs. Comparing fees is important because even modest annual charges compound over long periods.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Asset Allocation and Diversification",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/asset-allocation",
+    "content": "Asset allocation divides investments across categories such as stocks, bonds, and cash. Diversification spreads holdings within or across those categories to reduce concentration risk. The appropriate mix depends on financial goals, time horizon, and tolerance for losses.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Compound Interest Calculator",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator",
+    "content": "Compounding means earnings can generate additional earnings over time. Starting balance, contribution amount, rate of return, compounding frequency, and time horizon influence future value. Calculator results are projections based on assumptions, not guaranteed outcomes.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Savings Goal Calculator",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/financial-tools-calculators/calculators/savings-goal-calculator",
+    "content": "A savings goal calculation estimates the regular contributions needed to reach a target balance. The amount depends on existing savings, expected growth, the contribution schedule, and the goal date. Assumed returns may not materialize.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Define Your Goals",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/define-your-goals",
+    "content": "Financial goals identify what money is needed for and when. Separating short-term expenses from long-term objectives helps determine reasonable savings strategies and investment risk. A clear target makes planning and progress tracking more practical.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Diversify Your Investments",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/diversify-your-investments",
+    "content": "Diversification spreads money among different investments rather than relying on one security or industry. Combining different asset classes and holdings can limit the impact of a single poor performer, although diversification does not prevent all losses.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Gauge Your Risk Tolerance",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/gauge-your-risk-tolerance",
+    "content": "Risk tolerance concerns an investor's willingness and ability to withstand declines in investment value. Financial capacity, time until money is needed, and emotional reaction to volatility all matter when evaluating investment choices.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Save for a Rainy Day",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/save-rainy-day",
+    "content": "Emergency savings help cover unexpected expenses without needing to sell investments or borrow at expensive rates. Money required at short notice generally needs to be accessible and held with appropriate attention to safety and liquidity.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Small Savings Add Up to Big Money",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/small-savings-add-big-money",
+    "content": "Consistent contributions can accumulate substantially over long periods. Growth depends on how much is saved, how often deposits are made, the duration, and the return earned. Small recurring amounts may become meaningful through time and compounding.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Understand What It Means to Invest",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/understand-what-it-means-invest",
+    "content": "Investing places money in assets that can rise or fall in value. Potential returns and the possibility of losses are linked. Investors should understand an asset before buying it and consider how it fits their goals and time horizon.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "401(k) Plans",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/additional-resources/retirement-toolkit/employer-sponsored-plans/traditional-and-roth-401k-plans",
+    "content": "A 401(k) is an employer-sponsored retirement savings plan. Traditional and Roth contribution options can differ in when taxes are paid. Employer matching, plan fees, available investments, distribution rules, and eligibility can affect participants.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "403(b) and 457(b) Plans",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-accounts/tax-advantaged-accounts/retirement-savings/403b-and-457b-plans",
+    "content": "403(b) and 457(b) plans are retirement arrangements offered to certain employees, including workers at eligible nonprofit organizations and government employers. Contribution and withdrawal rules vary by plan type; employees should consult current plan documents.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Individual Retirement Accounts (IRAs)",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-accounts/tax-advantaged-accounts/retirement-savings/individual-retirement-accounts-iras",
+    "content": "An IRA is a tax-advantaged retirement account established by an individual. Traditional and Roth IRAs have different tax treatments and eligibility requirements. Contribution, conversion, and withdrawal rules depend on current law and personal circumstances.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Bonds - FAQs",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds",
+    "content": "Bonds are debt securities through which investors lend money to an issuer. Investors may receive interest and repayment of principal under agreed terms. Important risks include interest-rate changes, credit deterioration, inflation, and liquidity constraints.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Corporate Bonds",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products",
+    "content": "Corporate bonds represent borrowing by companies. Their yields and prices reflect factors such as creditworthiness, maturity, and prevailing interest rates. Bondholders face the possibility that issuers cannot meet payment obligations.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Municipal Bonds",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/municipal-bonds",
+    "content": "Municipal bonds are issued by state and local governments or related entities to finance activities and projects. Their interest can receive favorable tax treatment depending on the bond and investor, but credit, interest-rate, and liquidity risks remain.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Certificates of Deposit (CDs)",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/certificates-deposit-cds",
+    "content": "Certificates of deposit generally require keeping money with a bank or credit union for an agreed term in exchange for interest. Early withdrawal can trigger penalties. Rates, term length, and deposit insurance coverage should be compared.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Exchange-Traded Funds (ETFs)",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-2",
+    "content": "ETFs pool investor money into portfolios of securities and typically trade on exchanges throughout the trading day. They differ in objectives, diversification, costs, trading spreads, and risk. Investors should examine the holdings and disclosures rather than assuming every ETF is diversified.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Index Funds",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-4",
+    "content": "Index funds seek to track a specified market index rather than select securities solely through active management. They can be offered as mutual funds or ETFs. Tracking differences, fees, and the index's exposures affect investor outcomes.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Money Market Funds",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-5",
+    "content": "Money market funds invest primarily in short-term debt instruments and seek to provide liquidity and income. They are investment funds, not bank deposits, and their risks and protections differ from insured savings accounts.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Mutual Funds",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-funds-etfs/mutual-funds",
+    "content": "A mutual fund pools assets from many investors and invests according to a stated strategy. Mutual fund transactions generally occur at a calculated net asset value rather than trading continually like exchange-listed stocks. Costs and holdings vary by fund.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Target Date Funds",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-6",
+    "content": "Target date funds combine investments and generally shift their allocation over time toward a selected target year. Funds with similar target dates can differ in risk, fees, and investment mix. The target date does not guarantee a particular retirement outcome.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Stocks - FAQs",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks",
+    "content": "Shares of stock represent an ownership interest in a company. Stock returns can arise from dividends and price changes, but shareholders can lose money. Different share classes, market conditions, and company fundamentals affect investment risk.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Real Estate Investment Trusts (REITs)",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/real-estate-investment-trusts-reits",
+    "content": "REITs are entities that own or finance income-producing real estate. They provide exposure to real estate businesses but may carry market, financing, property-sector, and liquidity risks. Publicly traded and non-traded REITs can have different characteristics.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Online Investing",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/investing-your-own/online-investing",
+    "content": "Online brokerage tools make trading accessible, but quick order entry does not replace investment research. Investors should understand order types, fees, security practices, risk, and whether a trade suits their plan before placing it.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Direct Investing",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/investing-your-own/direct-investing",
+    "content": "Direct investing arrangements may allow investors to buy shares through company-sponsored plans rather than conventional brokerage trades. Features, purchase rules, fees, and availability vary, so investors should review plan documentation.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Brokers",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/brokers",
+    "content": "Brokers facilitate securities transactions for customers. Investors should understand brokerage services, account agreements, costs, potential conflicts, and the broker's registration and disciplinary record before selecting a firm or professional.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Investment Advisers",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/investment-advisers",
+    "content": "Investment advisers provide investment advice for compensation and are subject to applicable regulatory obligations. Comparing services, fees, fiduciary duties, and disclosure documents helps investors assess adviser relationships.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Check Out Your Investment Professional",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/check-out-your-investment-professional",
+    "content": "Investors can research a financial professional's registration, qualifications, and disclosed disciplinary history before entrusting money or accepting advice. Official databases help verify claims rather than relying only on advertisements or introductions.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Ask Questions",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/ask-questions",
+    "content": "Before hiring an investment professional, ask about services, compensation, account minimums, conflicts, investment approach, and how performance will be reported. Clear answers help determine whether the relationship fits investor needs.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Using EDGAR to Research Investments",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/researching-investments/using-edgar-research-investments",
+    "content": "EDGAR provides public access to many corporate disclosures filed with the SEC. Reviewing financial statements, risk factors, business descriptions, and management discussions can help investors evaluate companies before investing.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Ask and Check",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/researching-investments/ask-and-check",
+    "content": "Investors should ask questions and independently verify investment claims, the identity of promoters, and the registration status of securities offerings and financial professionals. Pressure to act quickly warrants additional caution.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Using EMMA - Researching Municipal Securities and 529 Plans",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/researching-investments/using-emma-researching-municipal",
+    "content": "EMMA provides information about municipal securities, including disclosures and pricing. Such information can help investors research municipal bonds and related securities, while comparing credit quality, yields, and applicable fees.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "How to Read a 10-K",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/getting-started/researching-investments/how-read-10-k",
+    "content": "A Form 10-K is a company's annual report filed with the SEC. It generally includes audited financial statements, business information, management discussion, and risk disclosures. Reading these sections helps assess a public company's performance and uncertainties.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "How to Read an 8-K",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/how-read-8",
+    "content": "Form 8-K is used by public companies to report specified significant events between periodic reports. Its disclosures can provide timely information about material agreements, leadership changes, or other reportable developments.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Pay Off Credit Cards or Other High Interest Debt",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/pay-credit-cards-or-other-high-interest",
+    "content": "High-interest debt can impose costs that exceed realistic investment returns. Paying down expensive balances can improve household cash flow and reduce financial vulnerability, although priorities depend on liquidity and individual circumstances.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Public Companies",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/public-companies",
+    "content": "Public companies issue securities and generally have ongoing disclosure obligations. Investors can review reports about a company's operations, financial condition, and risks, but public disclosure does not eliminate investment uncertainty.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Market Participants",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/market-participants",
+    "content": "Securities markets involve investors, brokers, dealers, exchanges, and other organizations that support trading, custody, clearance, or settlement. Their different roles affect how orders are handled and how market information reaches investors.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Types of Orders",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders",
+    "content": "Market orders prioritize execution but do not guarantee a particular price. Limit orders specify a price condition but may never execute. Understanding order types helps investors choose appropriate instructions for buying and selling securities.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Types of Brokerage Accounts",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-brokerage-accounts",
+    "content": "Brokerage accounts can differ in whether investors borrow money from the broker. Margin accounts introduce borrowing costs, maintenance requirements, and the possibility of forced liquidation when equity falls.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Stock Purchases and Sales: Long and Short",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/stock-purchases-and-sales-long-and",
+    "content": "Buying shares long means owning stock in anticipation of returns. Short selling generally involves borrowing shares and selling them, hoping to repurchase them later at a lower price. Short positions involve distinct risks, including potentially very large losses.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Executing an Order",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/executing-order",
+    "content": "A broker routes a securities order for execution through available markets or trading venues. Execution quality can depend on price, speed, likelihood of completion, and costs. Investors should understand how order routing may affect outcomes.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Advisory Accounts",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-accounts/advisory-accounts",
+    "content": "An investment advisory account commonly involves ongoing advice or portfolio management for a fee. Investors should compare the services included, conflicts, compensation structure, and disclosure terms with other account types.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Brokerage Accounts",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-accounts/brokerage-accounts",
+    "content": "A brokerage account allows an investor to hold and transact in securities through a broker. Accounts may differ by ownership, tax treatment, and margin privileges. Reviewing agreements, custody arrangements, and costs is important.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Tax-Advantaged Accounts",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-accounts/tax-advantaged-accounts",
+    "content": "Tax-advantaged accounts provide special tax treatment when used for eligible purposes such as retirement, education, or health expenses. Rules vary by account type, and tax benefits may depend on contribution limits, eligibility, and distribution conditions.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "529 Plans",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/529-plans",
+    "content": "A 529 plan is a tax-advantaged arrangement used for eligible education expenses. Education savings plans involve investments whose values fluctuate. Fees, state tax features, qualified expenses, and withdrawal rules should be reviewed.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "HSAs (Health Savings Accounts)",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-accounts/tax-advandtaged-accounts/hsas-health-savings-accounts",
+    "content": "A health savings account can provide tax advantages for qualifying medical expenses when eligibility conditions are met. Contributions, permitted investments, and distributions have rules that differ from retirement accounts.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "Retirement Savings",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-accounts/tax-advantaged-accounts/retirement-savings",
+    "content": "Retirement savings often combine employer plans, individual retirement accounts, and other assets. Planning involves contribution choices, asset allocation, time horizon, fees, and future spending needs. Account rules depend on plan details and current law.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  },
+  {
+    "title": "High-yield Corporate Bonds",
+    "source": "SEC Investor.gov",
+    "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/high",
+    "content": "High-yield corporate bonds generally offer greater promised yields because issuers carry higher credit risk. Investors should examine default probability, recovery expectations, liquidity, and sensitivity to economic conditions rather than focusing only on coupon rates.",
+    "content_type": "original_educational_summary",
+    "category": "financial_education"
+  }
+]
