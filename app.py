@@ -51,6 +51,18 @@ with st.expander("Cloud API Diagnostic"):
                 f"OpenAI diagnostic failed: "
                 f"{type(e).__name__}"
             )
+
+            status = getattr(e, "status_code", None)
+
+            if status is not None:
+                st.write(f"HTTP status: {status}")
+
+            body = getattr(e, "body", None)
+
+            if isinstance(body, dict):
+                st.write("Error type:", body.get("type"))
+                st.write("Error code:", body.get("code"))
+
             # Do not print raw exceptions: they may
             # contain sensitive request information.
 
