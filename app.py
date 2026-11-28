@@ -1,3 +1,6 @@
+import os
+from openai import OpenAI
+
 import streamlit as st
 import pandas as pd
 
@@ -20,6 +23,36 @@ st.set_page_config(
 st.title("💰 Finnie AI Finance Assistant")
 st.write("Your multi-agent financial education assistant")
 
+# Temporary cloud API diagnostic
+with st.expander("Cloud API Diagnostic"):
+    if st.button("Test OpenAI Connection"):
+        try:
+            key = os.getenv("OPENAI_API_KEY")
+            model_name = os.getenv(
+                "OPENAI_MODEL", "gpt-4.1-mini"
+            )
+
+            if not key:
+                st.error("OPENAI_API_KEY is missing.")
+            else:
+                client = OpenAI(api_key=key)
+
+                result = client.responses.create(
+                    model=model_name,
+                    input="Reply with exactly: FINNIE_OK"
+                )
+
+                st.success(
+                    f"OpenAI response: {result.output_text}"
+                )
+
+        except Exception as e:
+            st.error(
+                f"OpenAI diagnostic failed: "
+                f"{type(e).__name__}"
+            )
+            # Do not print raw exceptions: they may
+            # contain sensitive request information.
 
 chat_tab, portfolio_tab, markets_tab, goals_tab, knowledge_tab = st.tabs([
     "💬 Chat",
