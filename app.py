@@ -86,6 +86,68 @@ with st.expander("Cloud API Diagnostic"):
             )
 
 
+# Temporary LangGraph diagnostic
+from workflow import router, finance_graph, model
+
+if st.button("Test LangGraph Router"):
+    st.write(
+        "LangGraph model:",
+        getattr(model, "model_name", "Unknown")
+    )
+
+    test_state = {
+        "question": "What is an ETF?",
+        "agent": "",
+        "answer": "",
+        "portfolio_data": None
+    }
+
+    try:
+        st.info("Calling LangGraph router...")
+
+        route_result = router(test_state)
+
+        st.success("Router completed!")
+        st.write("Selected agent:", route_result["agent"])
+
+    except Exception as e:
+        st.error(f"Router failed: {type(e).__name__}")
+
+        if getattr(e, "status_code", None):
+            st.write("HTTP status:", e.status_code)
+
+        body = getattr(e, "body", None)
+        if isinstance(body, dict):
+            st.write("Error code:", body.get("code"))
+
+
+if st.button("Test Complete LangGraph Workflow"):
+    try:
+        st.info("Starting finance_graph.invoke()...")
+
+        result = finance_graph.invoke({
+            "question": "What is an ETF?",
+            "agent": "",
+            "answer": "",
+            "portfolio_data": None
+        })
+
+        st.success("LangGraph completed!")
+        st.write("Selected agent:", result["agent"])
+        st.write("Answer:", result["answer"])
+
+    except Exception as e:
+        st.error(
+            f"Workflow failed: {type(e).__name__}"
+        )
+
+        if getattr(e, "status_code", None):
+            st.write("HTTP status:", e.status_code)
+
+        body = getattr(e, "body", None)
+        if isinstance(body, dict):
+            st.write("Error code:", body.get("code"))
+
             # Do not print raw exceptions: they may
             # contain sensitive request information.
 
