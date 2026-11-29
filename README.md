@@ -1,17 +1,17 @@
 # Finnie — AI Finance Assistant
 
 
-## Live Demo
-
-Try Finnie AI Finance Assistant online:
-
-[Launch Finnie](https://finnie-ai-finance-assistant-9mlqjzyyppobpnsoy3wlyz.streamlit.app/)
-
 ## Project Overview
 
 Finnie is a multi-agent AI financial education assistant developed as a Python capstone project. It helps users understand financial concepts, analyze portfolios, plan savings goals, retrieve market information, and explore financial news.
 
 The application uses LangGraph to route user questions to six specialized AI agents.
+
+## Live Demo
+
+Try Finnie AI Finance Assistant online:
+
+[Launch Finnie](https://finnie-ai-finance-assistant-9mlqjzyyppobpnsoy3wlyz.streamlit.app/)
 
 ## Features
 
